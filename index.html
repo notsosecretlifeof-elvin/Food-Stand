@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Red Sea Food Stand</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>🍽️ Red Sea Food Stand</header>
+
+<div class="container">
+
+  <!-- MENU -->
+  <div class="box">
+    <h3>📋 Menu</h3>
+    <div id="menu"></div>
+  </div>
+
+  <!-- CART -->
+  <div class="box cart-box">
+    <h3>🛒 Your Order</h3>
+
+    <div id="cartList"><i>Cart is empty</i></div>
+    <div id="total"></div>
+
+    <input id="customerName" placeholder="Your name">
+    <input type="number" id="moneyGiven" placeholder="Money given (UGX)" oninput="calcChange()">
+
+    <div id="changeBox"></div>
+
+    <button class="placeOrder" onclick="placeOrder()">Place Order</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
